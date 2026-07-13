@@ -28,7 +28,7 @@ Parameters:
     Default: "{}"
   RepoUrl:
     Type: String
-    Default: "https://github.com/aws-samples/bedrock-chat.git"
+    Default: "https://github.com/ahmedkhaled4d/llm-bedrock-lab.git"
   Version:
     Type: String
     Default: "v3"
